@@ -401,8 +401,10 @@ Test (x emacsclient) + "&Emacs Client" Exec exec emacsclient --alternate-editor=
 Test (x brave-browser) + "&Brave Browser" Exec exec brave-browser
 Test (x chromium) + "&Chromium" Exec exec chromium
 Test (x google-chrome) + "&Google Chrome" Exec exec google-chrome
-Test (x firefox) + "&Firefox" Exec exec firefox
-Test (x thunar) + "&Thunar File Manager" Exec exec thunar
+Test (x firefox) + "F&irefox" Exec exec firefox
+Test (x thunar) + "Thunar &File Manager" Exec exec thunar
+Test (x telegram) + "&Telegram" Exec exec telegram
+Test (x signal-desktop) + "&Signal" Exec exec signal-desktop
 Test (x liferea) + "&Liferea" Exec exec liferea
 Test (x gvim) + "g&Vim" Exec exec gvim
 Test (x gimp) + "&Gimp" Exec exec gimp
