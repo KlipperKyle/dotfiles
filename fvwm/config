@@ -40,7 +40,7 @@ InfoStoreAdd terminal x-terminal-emulator
 
 # Commonly used applications
 InfoStoreAdd runcmd "dmenu_run"
-InfoStoreAdd runcmdopt "-nb '#2b4e5e'"
+InfoStoreAdd runcmdopt "-nb '#2b4e5e' -b"
 InfoStoreAdd appfinder "xfce4-appfinder"
 InfoStoreAdd editor "emacsclient --alternate-editor= -c"
 InfoStoreAdd fileman "thunar"
