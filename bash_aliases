@@ -22,6 +22,8 @@ if [ -x /usr/bin/dircolors ]; then
     alias egrep='egrep --color=auto'
 fi
 
+alias cal='ncal -b3'
+
 # Emacs inferior shells, 9term, etc
 if [[ "$TERM" == "dumb" ]]; then
     export PAGER=cat
