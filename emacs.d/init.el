@@ -81,12 +81,14 @@
 ;; GUI quality of life improvements
 (setopt column-number-mode t
 	confirm-kill-emacs 'y-or-n-p
+	context-menu-mode t
 	delete-selection-mode nil
 	editorconfig-mode t
 	frame-resize-pixelwise t
 	indicate-buffer-boundaries t
 	indicate-empty-lines t
 	inhibit-startup-screen t
+	menu-bar-mode nil
 	mouse-yank-at-point t
 	recentf-mode t
 	save-interprogram-paste-before-kill t
